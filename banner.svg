@@ -1,0 +1,1921 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320">
+  <defs>
+    <radialGradient id="bg-glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="55%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#090d13" />
+    </radialGradient>
+    <radialGradient id="core-glow" cx="50%" cy="55%" r="40%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .intro {
+      opacity: 0;
+      animation: introBurst 1.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .wave {
+      animation: floatWave 3.4s ease-in-out infinite;
+    }
+    @keyframes introBurst {
+      0% {
+        opacity: 0;
+        transform: translate(var(--dx), var(--dy)) scale(0.15);
+      }
+      100% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+      }
+    }
+    @keyframes floatWave {
+      0%, 100% {
+        transform: translateY(var(--amp-neg));
+        opacity: var(--op-min);
+      }
+      50% {
+        transform: translateY(var(--amp-pos));
+        opacity: var(--op-max);
+      }
+    }
+  </style>
+
+  <rect width="900" height="320" rx="14" fill="url(#bg-glow)" />
+  <rect width="900" height="320" rx="14" fill="url(#core-glow)" />
+
+  <g>
+      <g transform="translate(260.6, 116.3)">
+        <g class="intro" style="--dx:142px; --dy:-7.2px; animation-delay:0.78s">
+          <circle class="wave" r="2.15" fill="hsl(195, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:0s" />
+        </g>
+      </g>
+      <g transform="translate(275.7, 116.3)">
+        <g class="intro" style="--dx:130.7px; --dy:-7.2px; animation-delay:0.75s">
+          <circle class="wave" r="2.15" fill="hsl(198, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-0.14s" />
+        </g>
+      </g>
+      <g transform="translate(290.9, 116.3)">
+        <g class="intro" style="--dx:119.3px; --dy:-7.2px; animation-delay:0.72s">
+          <circle class="wave" r="2.15" fill="hsl(201, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-0.28s" />
+        </g>
+      </g>
+      <g transform="translate(306.1, 116.3)">
+        <g class="intro" style="--dx:107.9px; --dy:-7.2px; animation-delay:0.69s">
+          <circle class="wave" r="2.15" fill="hsl(204, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-0.42s" />
+        </g>
+      </g>
+      <g transform="translate(321.2, 116.3)">
+        <g class="intro" style="--dx:96.6px; --dy:-7.2px; animation-delay:0.67s">
+          <circle class="wave" r="2.15" fill="hsl(207, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-0.56s" />
+        </g>
+      </g>
+      <g transform="translate(336.4, 116.3)">
+        <g class="intro" style="--dx:85.2px; --dy:-7.2px; animation-delay:0.64s">
+          <circle class="wave" r="2.15" fill="hsl(209, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-0.7s" />
+        </g>
+      </g>
+      <g transform="translate(351.5, 116.3)">
+        <g class="intro" style="--dx:73.9px; --dy:-7.2px; animation-delay:0.62s">
+          <circle class="wave" r="2.15" fill="hsl(212, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-0.84s" />
+        </g>
+      </g>
+      <g transform="translate(366.7, 116.3)">
+        <g class="intro" style="--dx:62.5px; --dy:-7.2px; animation-delay:0.6s">
+          <circle class="wave" r="2.15" fill="hsl(215, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-0.98s" />
+        </g>
+      </g>
+      <g transform="translate(381.8, 116.3)">
+        <g class="intro" style="--dx:51.1px; --dy:-7.2px; animation-delay:0.58s">
+          <circle class="wave" r="2.15" fill="hsl(218, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-1.12s" />
+        </g>
+      </g>
+      <g transform="translate(397, 116.3)">
+        <g class="intro" style="--dx:39.8px; --dy:-7.2px; animation-delay:0.57s">
+          <circle class="wave" r="2.15" fill="hsl(221, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-1.26s" />
+        </g>
+      </g>
+      <g transform="translate(412.1, 116.3)">
+        <g class="intro" style="--dx:28.4px; --dy:-7.2px; animation-delay:0.56s">
+          <circle class="wave" r="2.15" fill="hsl(224, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-1.4s" />
+        </g>
+      </g>
+      <g transform="translate(427.3, 116.3)">
+        <g class="intro" style="--dx:17px; --dy:-7.2px; animation-delay:0.55s">
+          <circle class="wave" r="2.15" fill="hsl(227, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-1.54s" />
+        </g>
+      </g>
+      <g transform="translate(442.4, 116.3)">
+        <g class="intro" style="--dx:5.7px; --dy:-7.2px; animation-delay:0.55s">
+          <circle class="wave" r="2.15" fill="hsl(230, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-1.68s" />
+        </g>
+      </g>
+      <g transform="translate(457.6, 116.3)">
+        <g class="intro" style="--dx:-5.7px; --dy:-7.2px; animation-delay:0.55s">
+          <circle class="wave" r="2.15" fill="hsl(233, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-1.82s" />
+        </g>
+      </g>
+      <g transform="translate(472.7, 116.3)">
+        <g class="intro" style="--dx:-17px; --dy:-7.2px; animation-delay:0.55s">
+          <circle class="wave" r="2.15" fill="hsl(235, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-1.96s" />
+        </g>
+      </g>
+      <g transform="translate(487.9, 116.3)">
+        <g class="intro" style="--dx:-28.4px; --dy:-7.2px; animation-delay:0.56s">
+          <circle class="wave" r="2.15" fill="hsl(238, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-2.1s" />
+        </g>
+      </g>
+      <g transform="translate(503, 116.3)">
+        <g class="intro" style="--dx:-39.8px; --dy:-7.2px; animation-delay:0.57s">
+          <circle class="wave" r="2.15" fill="hsl(241, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-2.24s" />
+        </g>
+      </g>
+      <g transform="translate(518.2, 116.3)">
+        <g class="intro" style="--dx:-51.2px; --dy:-7.2px; animation-delay:0.58s">
+          <circle class="wave" r="2.15" fill="hsl(244, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-2.38s" />
+        </g>
+      </g>
+      <g transform="translate(533.3, 116.3)">
+        <g class="intro" style="--dx:-62.5px; --dy:-7.2px; animation-delay:0.6s">
+          <circle class="wave" r="2.15" fill="hsl(247, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-2.52s" />
+        </g>
+      </g>
+      <g transform="translate(548.5, 116.3)">
+        <g class="intro" style="--dx:-73.9px; --dy:-7.2px; animation-delay:0.62s">
+          <circle class="wave" r="2.15" fill="hsl(250, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-2.66s" />
+        </g>
+      </g>
+      <g transform="translate(563.6, 116.3)">
+        <g class="intro" style="--dx:-85.2px; --dy:-7.2px; animation-delay:0.64s">
+          <circle class="wave" r="2.15" fill="hsl(253, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-2.8s" />
+        </g>
+      </g>
+      <g transform="translate(578.8, 116.3)">
+        <g class="intro" style="--dx:-96.6px; --dy:-7.2px; animation-delay:0.67s">
+          <circle class="wave" r="2.15" fill="hsl(256, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-2.94s" />
+        </g>
+      </g>
+      <g transform="translate(593.9, 116.3)">
+        <g class="intro" style="--dx:-107.9px; --dy:-7.2px; animation-delay:0.69s">
+          <circle class="wave" r="2.15" fill="hsl(258, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(609.1, 116.3)">
+        <g class="intro" style="--dx:-119.3px; --dy:-7.2px; animation-delay:0.72s">
+          <circle class="wave" r="2.15" fill="hsl(261, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(624.3, 116.3)">
+        <g class="intro" style="--dx:-130.7px; --dy:-7.2px; animation-delay:0.75s">
+          <circle class="wave" r="2.15" fill="hsl(264, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(639.4, 116.3)">
+        <g class="intro" style="--dx:-142px; --dy:-7.2px; animation-delay:0.78s">
+          <circle class="wave" r="2.15" fill="hsl(267, 95%, 62%)"
+            style="--amp-neg:-7.7px; --amp-pos:7.7px; --op-min:0.25; --op-max:0.54; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(249.5, 120.4)">
+        <g class="intro" style="--dx:150.4px; --dy:-10.3px; animation-delay:0.71s">
+          <circle class="wave" r="2.21" fill="hsl(195, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-0.28s" />
+        </g>
+      </g>
+      <g transform="translate(265.5, 120.4)">
+        <g class="intro" style="--dx:138.4px; --dy:-10.3px; animation-delay:0.68s">
+          <circle class="wave" r="2.21" fill="hsl(198, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-0.42s" />
+        </g>
+      </g>
+      <g transform="translate(281.6, 120.4)">
+        <g class="intro" style="--dx:126.3px; --dy:-10.3px; animation-delay:0.64s">
+          <circle class="wave" r="2.21" fill="hsl(201, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-0.56s" />
+        </g>
+      </g>
+      <g transform="translate(297.6, 120.4)">
+        <g class="intro" style="--dx:114.3px; --dy:-10.3px; animation-delay:0.61s">
+          <circle class="wave" r="2.21" fill="hsl(204, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-0.7s" />
+        </g>
+      </g>
+      <g transform="translate(313.7, 120.4)">
+        <g class="intro" style="--dx:102.2px; --dy:-10.3px; animation-delay:0.59s">
+          <circle class="wave" r="2.21" fill="hsl(207, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-0.84s" />
+        </g>
+      </g>
+      <g transform="translate(329.7, 120.4)">
+        <g class="intro" style="--dx:90.2px; --dy:-10.3px; animation-delay:0.56s">
+          <circle class="wave" r="2.21" fill="hsl(209, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-0.98s" />
+        </g>
+      </g>
+      <g transform="translate(345.7, 120.4)">
+        <g class="intro" style="--dx:78.2px; --dy:-10.3px; animation-delay:0.53s">
+          <circle class="wave" r="2.21" fill="hsl(212, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-1.12s" />
+        </g>
+      </g>
+      <g transform="translate(361.8, 120.4)">
+        <g class="intro" style="--dx:66.1px; --dy:-10.3px; animation-delay:0.51s">
+          <circle class="wave" r="2.21" fill="hsl(215, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-1.26s" />
+        </g>
+      </g>
+      <g transform="translate(377.8, 120.4)">
+        <g class="intro" style="--dx:54.1px; --dy:-10.3px; animation-delay:0.49s">
+          <circle class="wave" r="2.21" fill="hsl(218, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-1.4s" />
+        </g>
+      </g>
+      <g transform="translate(393.9, 120.4)">
+        <g class="intro" style="--dx:42.1px; --dy:-10.3px; animation-delay:0.48s">
+          <circle class="wave" r="2.21" fill="hsl(221, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-1.54s" />
+        </g>
+      </g>
+      <g transform="translate(409.9, 120.4)">
+        <g class="intro" style="--dx:30.1px; --dy:-10.3px; animation-delay:0.46s">
+          <circle class="wave" r="2.21" fill="hsl(224, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-1.68s" />
+        </g>
+      </g>
+      <g transform="translate(425.9, 120.4)">
+        <g class="intro" style="--dx:18.1px; --dy:-10.3px; animation-delay:0.45s">
+          <circle class="wave" r="2.21" fill="hsl(227, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-1.82s" />
+        </g>
+      </g>
+      <g transform="translate(442, 120.4)">
+        <g class="intro" style="--dx:6px; --dy:-10.3px; animation-delay:0.45s">
+          <circle class="wave" r="2.21" fill="hsl(230, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-1.96s" />
+        </g>
+      </g>
+      <g transform="translate(458, 120.4)">
+        <g class="intro" style="--dx:-6px; --dy:-10.3px; animation-delay:0.45s">
+          <circle class="wave" r="2.21" fill="hsl(233, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-2.1s" />
+        </g>
+      </g>
+      <g transform="translate(474.1, 120.4)">
+        <g class="intro" style="--dx:-18.1px; --dy:-10.3px; animation-delay:0.45s">
+          <circle class="wave" r="2.21" fill="hsl(235, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-2.24s" />
+        </g>
+      </g>
+      <g transform="translate(490.1, 120.4)">
+        <g class="intro" style="--dx:-30.1px; --dy:-10.3px; animation-delay:0.46s">
+          <circle class="wave" r="2.21" fill="hsl(238, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-2.38s" />
+        </g>
+      </g>
+      <g transform="translate(506.1, 120.4)">
+        <g class="intro" style="--dx:-42.1px; --dy:-10.3px; animation-delay:0.48s">
+          <circle class="wave" r="2.21" fill="hsl(241, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-2.52s" />
+        </g>
+      </g>
+      <g transform="translate(522.2, 120.4)">
+        <g class="intro" style="--dx:-54.2px; --dy:-10.3px; animation-delay:0.49s">
+          <circle class="wave" r="2.21" fill="hsl(244, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-2.66s" />
+        </g>
+      </g>
+      <g transform="translate(538.2, 120.4)">
+        <g class="intro" style="--dx:-66.2px; --dy:-10.3px; animation-delay:0.51s">
+          <circle class="wave" r="2.21" fill="hsl(247, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-2.8s" />
+        </g>
+      </g>
+      <g transform="translate(554.3, 120.4)">
+        <g class="intro" style="--dx:-78.2px; --dy:-10.3px; animation-delay:0.53s">
+          <circle class="wave" r="2.21" fill="hsl(250, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-2.94s" />
+        </g>
+      </g>
+      <g transform="translate(570.3, 120.4)">
+        <g class="intro" style="--dx:-90.2px; --dy:-10.3px; animation-delay:0.56s">
+          <circle class="wave" r="2.21" fill="hsl(253, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(586.3, 120.4)">
+        <g class="intro" style="--dx:-102.2px; --dy:-10.3px; animation-delay:0.59s">
+          <circle class="wave" r="2.21" fill="hsl(256, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(602.4, 120.4)">
+        <g class="intro" style="--dx:-114.3px; --dy:-10.3px; animation-delay:0.61s">
+          <circle class="wave" r="2.21" fill="hsl(258, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(618.4, 120.4)">
+        <g class="intro" style="--dx:-126.3px; --dy:-10.3px; animation-delay:0.64s">
+          <circle class="wave" r="2.21" fill="hsl(261, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(634.5, 120.4)">
+        <g class="intro" style="--dx:-138.4px; --dy:-10.3px; animation-delay:0.68s">
+          <circle class="wave" r="2.21" fill="hsl(264, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-3.64s" />
+        </g>
+      </g>
+      <g transform="translate(650.5, 120.4)">
+        <g class="intro" style="--dx:-150.4px; --dy:-10.3px; animation-delay:0.71s">
+          <circle class="wave" r="2.21" fill="hsl(267, 95%, 62%)"
+            style="--amp-neg:-8.2px; --amp-pos:8.2px; --op-min:0.26; --op-max:0.55; animation-delay:-3.78s" />
+        </g>
+      </g>
+      <g transform="translate(237, 125.1)">
+        <g class="intro" style="--dx:159.8px; --dy:-13.8px; animation-delay:0.65s">
+          <circle class="wave" r="2.27" fill="hsl(195, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-0.56s" />
+        </g>
+      </g>
+      <g transform="translate(254, 125.1)">
+        <g class="intro" style="--dx:147px; --dy:-13.8px; animation-delay:0.62s">
+          <circle class="wave" r="2.27" fill="hsl(198, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-0.7s" />
+        </g>
+      </g>
+      <g transform="translate(271.1, 125.1)">
+        <g class="intro" style="--dx:134.2px; --dy:-13.8px; animation-delay:0.58s">
+          <circle class="wave" r="2.27" fill="hsl(201, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-0.84s" />
+        </g>
+      </g>
+      <g transform="translate(288.1, 125.1)">
+        <g class="intro" style="--dx:121.4px; --dy:-13.8px; animation-delay:0.55s">
+          <circle class="wave" r="2.27" fill="hsl(204, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-0.98s" />
+        </g>
+      </g>
+      <g transform="translate(305.2, 125.1)">
+        <g class="intro" style="--dx:108.6px; --dy:-13.8px; animation-delay:0.51s">
+          <circle class="wave" r="2.27" fill="hsl(207, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-1.12s" />
+        </g>
+      </g>
+      <g transform="translate(322.2, 125.1)">
+        <g class="intro" style="--dx:95.9px; --dy:-13.8px; animation-delay:0.48s">
+          <circle class="wave" r="2.27" fill="hsl(209, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-1.26s" />
+        </g>
+      </g>
+      <g transform="translate(339.2, 125.1)">
+        <g class="intro" style="--dx:83.1px; --dy:-13.8px; animation-delay:0.45s">
+          <circle class="wave" r="2.27" fill="hsl(212, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-1.4s" />
+        </g>
+      </g>
+      <g transform="translate(356.3, 125.1)">
+        <g class="intro" style="--dx:70.3px; --dy:-13.8px; animation-delay:0.43s">
+          <circle class="wave" r="2.27" fill="hsl(215, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-1.54s" />
+        </g>
+      </g>
+      <g transform="translate(373.3, 125.1)">
+        <g class="intro" style="--dx:57.5px; --dy:-13.8px; animation-delay:0.4s">
+          <circle class="wave" r="2.27" fill="hsl(218, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-1.68s" />
+        </g>
+      </g>
+      <g transform="translate(390.4, 125.1)">
+        <g class="intro" style="--dx:44.7px; --dy:-13.8px; animation-delay:0.38s">
+          <circle class="wave" r="2.27" fill="hsl(221, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-1.82s" />
+        </g>
+      </g>
+      <g transform="translate(407.4, 125.1)">
+        <g class="intro" style="--dx:32px; --dy:-13.8px; animation-delay:0.37s">
+          <circle class="wave" r="2.27" fill="hsl(224, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-1.96s" />
+        </g>
+      </g>
+      <g transform="translate(424.4, 125.1)">
+        <g class="intro" style="--dx:19.2px; --dy:-13.8px; animation-delay:0.36s">
+          <circle class="wave" r="2.27" fill="hsl(227, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-2.1s" />
+        </g>
+      </g>
+      <g transform="translate(441.5, 125.1)">
+        <g class="intro" style="--dx:6.4px; --dy:-13.8px; animation-delay:0.35s">
+          <circle class="wave" r="2.27" fill="hsl(230, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-2.24s" />
+        </g>
+      </g>
+      <g transform="translate(458.5, 125.1)">
+        <g class="intro" style="--dx:-6.4px; --dy:-13.8px; animation-delay:0.35s">
+          <circle class="wave" r="2.27" fill="hsl(233, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-2.38s" />
+        </g>
+      </g>
+      <g transform="translate(475.6, 125.1)">
+        <g class="intro" style="--dx:-19.2px; --dy:-13.8px; animation-delay:0.36s">
+          <circle class="wave" r="2.27" fill="hsl(235, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-2.52s" />
+        </g>
+      </g>
+      <g transform="translate(492.6, 125.1)">
+        <g class="intro" style="--dx:-32px; --dy:-13.8px; animation-delay:0.37s">
+          <circle class="wave" r="2.27" fill="hsl(238, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-2.66s" />
+        </g>
+      </g>
+      <g transform="translate(509.6, 125.1)">
+        <g class="intro" style="--dx:-44.7px; --dy:-13.8px; animation-delay:0.38s">
+          <circle class="wave" r="2.27" fill="hsl(241, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-2.8s" />
+        </g>
+      </g>
+      <g transform="translate(526.7, 125.1)">
+        <g class="intro" style="--dx:-57.5px; --dy:-13.8px; animation-delay:0.4s">
+          <circle class="wave" r="2.27" fill="hsl(244, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-2.94s" />
+        </g>
+      </g>
+      <g transform="translate(543.7, 125.1)">
+        <g class="intro" style="--dx:-70.3px; --dy:-13.8px; animation-delay:0.43s">
+          <circle class="wave" r="2.27" fill="hsl(247, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(560.8, 125.1)">
+        <g class="intro" style="--dx:-83.1px; --dy:-13.8px; animation-delay:0.45s">
+          <circle class="wave" r="2.27" fill="hsl(250, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(577.8, 125.1)">
+        <g class="intro" style="--dx:-95.8px; --dy:-13.8px; animation-delay:0.48s">
+          <circle class="wave" r="2.27" fill="hsl(253, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(594.8, 125.1)">
+        <g class="intro" style="--dx:-108.6px; --dy:-13.8px; animation-delay:0.51s">
+          <circle class="wave" r="2.27" fill="hsl(256, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(611.9, 125.1)">
+        <g class="intro" style="--dx:-121.4px; --dy:-13.8px; animation-delay:0.55s">
+          <circle class="wave" r="2.27" fill="hsl(258, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-3.64s" />
+        </g>
+      </g>
+      <g transform="translate(628.9, 125.1)">
+        <g class="intro" style="--dx:-134.2px; --dy:-13.8px; animation-delay:0.58s">
+          <circle class="wave" r="2.27" fill="hsl(261, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-3.78s" />
+        </g>
+      </g>
+      <g transform="translate(646, 125.1)">
+        <g class="intro" style="--dx:-147px; --dy:-13.8px; animation-delay:0.62s">
+          <circle class="wave" r="2.27" fill="hsl(264, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-3.92s" />
+        </g>
+      </g>
+      <g transform="translate(663, 125.1)">
+        <g class="intro" style="--dx:-159.8px; --dy:-13.8px; animation-delay:0.65s">
+          <circle class="wave" r="2.27" fill="hsl(267, 95%, 62%)"
+            style="--amp-neg:-8.7px; --amp-pos:8.7px; --op-min:0.27; --op-max:0.57; animation-delay:-4.06s" />
+        </g>
+      </g>
+      <g transform="translate(222.8, 130.5)">
+        <g class="intro" style="--dx:170.4px; --dy:-17.9px; animation-delay:0.6s">
+          <circle class="wave" r="2.34" fill="hsl(195, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-0.84s" />
+        </g>
+      </g>
+      <g transform="translate(241, 130.5)">
+        <g class="intro" style="--dx:156.8px; --dy:-17.9px; animation-delay:0.56s">
+          <circle class="wave" r="2.34" fill="hsl(198, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-0.98s" />
+        </g>
+      </g>
+      <g transform="translate(259.2, 130.5)">
+        <g class="intro" style="--dx:143.1px; --dy:-17.9px; animation-delay:0.53s">
+          <circle class="wave" r="2.34" fill="hsl(201, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-1.12s" />
+        </g>
+      </g>
+      <g transform="translate(277.4, 130.5)">
+        <g class="intro" style="--dx:129.5px; --dy:-17.9px; animation-delay:0.49s">
+          <circle class="wave" r="2.34" fill="hsl(204, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-1.26s" />
+        </g>
+      </g>
+      <g transform="translate(295.5, 130.5)">
+        <g class="intro" style="--dx:115.9px; --dy:-17.9px; animation-delay:0.45s">
+          <circle class="wave" r="2.34" fill="hsl(207, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-1.4s" />
+        </g>
+      </g>
+      <g transform="translate(313.7, 130.5)">
+        <g class="intro" style="--dx:102.2px; --dy:-17.9px; animation-delay:0.41s">
+          <circle class="wave" r="2.34" fill="hsl(209, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-1.54s" />
+        </g>
+      </g>
+      <g transform="translate(331.9, 130.5)">
+        <g class="intro" style="--dx:88.6px; --dy:-17.9px; animation-delay:0.38s">
+          <circle class="wave" r="2.34" fill="hsl(212, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-1.68s" />
+        </g>
+      </g>
+      <g transform="translate(350.1, 130.5)">
+        <g class="intro" style="--dx:74.9px; --dy:-17.9px; animation-delay:0.35s">
+          <circle class="wave" r="2.34" fill="hsl(215, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-1.82s" />
+        </g>
+      </g>
+      <g transform="translate(368.2, 130.5)">
+        <g class="intro" style="--dx:61.4px; --dy:-17.9px; animation-delay:0.32s">
+          <circle class="wave" r="2.34" fill="hsl(218, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-1.96s" />
+        </g>
+      </g>
+      <g transform="translate(386.4, 130.5)">
+        <g class="intro" style="--dx:47.7px; --dy:-17.9px; animation-delay:0.29s">
+          <circle class="wave" r="2.34" fill="hsl(221, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-2.1s" />
+        </g>
+      </g>
+      <g transform="translate(404.6, 130.5)">
+        <g class="intro" style="--dx:34px; --dy:-17.9px; animation-delay:0.27s">
+          <circle class="wave" r="2.34" fill="hsl(224, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-2.24s" />
+        </g>
+      </g>
+      <g transform="translate(422.7, 130.5)">
+        <g class="intro" style="--dx:20.5px; --dy:-17.9px; animation-delay:0.26s">
+          <circle class="wave" r="2.34" fill="hsl(227, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-2.38s" />
+        </g>
+      </g>
+      <g transform="translate(440.9, 130.5)">
+        <g class="intro" style="--dx:6.8px; --dy:-17.9px; animation-delay:0.25s">
+          <circle class="wave" r="2.34" fill="hsl(230, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-2.52s" />
+        </g>
+      </g>
+      <g transform="translate(459.1, 130.5)">
+        <g class="intro" style="--dx:-6.8px; --dy:-17.9px; animation-delay:0.25s">
+          <circle class="wave" r="2.34" fill="hsl(233, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-2.66s" />
+        </g>
+      </g>
+      <g transform="translate(477.3, 130.5)">
+        <g class="intro" style="--dx:-20.5px; --dy:-17.9px; animation-delay:0.26s">
+          <circle class="wave" r="2.34" fill="hsl(235, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-2.8s" />
+        </g>
+      </g>
+      <g transform="translate(495.4, 130.5)">
+        <g class="intro" style="--dx:-34px; --dy:-17.9px; animation-delay:0.27s">
+          <circle class="wave" r="2.34" fill="hsl(238, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-2.94s" />
+        </g>
+      </g>
+      <g transform="translate(513.6, 130.5)">
+        <g class="intro" style="--dx:-47.7px; --dy:-17.9px; animation-delay:0.29s">
+          <circle class="wave" r="2.34" fill="hsl(241, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(531.8, 130.5)">
+        <g class="intro" style="--dx:-61.3px; --dy:-17.9px; animation-delay:0.32s">
+          <circle class="wave" r="2.34" fill="hsl(244, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(549.9, 130.5)">
+        <g class="intro" style="--dx:-74.9px; --dy:-17.9px; animation-delay:0.35s">
+          <circle class="wave" r="2.34" fill="hsl(247, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(568.1, 130.5)">
+        <g class="intro" style="--dx:-88.6px; --dy:-17.9px; animation-delay:0.38s">
+          <circle class="wave" r="2.34" fill="hsl(250, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(586.3, 130.5)">
+        <g class="intro" style="--dx:-102.2px; --dy:-17.9px; animation-delay:0.41s">
+          <circle class="wave" r="2.34" fill="hsl(253, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-3.64s" />
+        </g>
+      </g>
+      <g transform="translate(604.5, 130.5)">
+        <g class="intro" style="--dx:-115.9px; --dy:-17.9px; animation-delay:0.45s">
+          <circle class="wave" r="2.34" fill="hsl(256, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-3.78s" />
+        </g>
+      </g>
+      <g transform="translate(622.6, 130.5)">
+        <g class="intro" style="--dx:-129.5px; --dy:-17.9px; animation-delay:0.49s">
+          <circle class="wave" r="2.34" fill="hsl(258, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-3.92s" />
+        </g>
+      </g>
+      <g transform="translate(640.8, 130.5)">
+        <g class="intro" style="--dx:-143.1px; --dy:-17.9px; animation-delay:0.53s">
+          <circle class="wave" r="2.34" fill="hsl(261, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-4.06s" />
+        </g>
+      </g>
+      <g transform="translate(659, 130.5)">
+        <g class="intro" style="--dx:-156.8px; --dy:-17.9px; animation-delay:0.56s">
+          <circle class="wave" r="2.34" fill="hsl(264, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-4.2s" />
+        </g>
+      </g>
+      <g transform="translate(677.2, 130.5)">
+        <g class="intro" style="--dx:-170.4px; --dy:-17.9px; animation-delay:0.6s">
+          <circle class="wave" r="2.34" fill="hsl(267, 95%, 63%)"
+            style="--amp-neg:-9.3px; --amp-pos:9.3px; --op-min:0.27; --op-max:0.58; animation-delay:-4.34s" />
+        </g>
+      </g>
+      <g transform="translate(206.7, 136.5)">
+        <g class="intro" style="--dx:182.5px; --dy:-22.4px; animation-delay:0.57s">
+          <circle class="wave" r="2.42" fill="hsl(195, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-1.12s" />
+        </g>
+      </g>
+      <g transform="translate(226.1, 136.5)">
+        <g class="intro" style="--dx:167.9px; --dy:-22.4px; animation-delay:0.53s">
+          <circle class="wave" r="2.42" fill="hsl(198, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-1.26s" />
+        </g>
+      </g>
+      <g transform="translate(245.6, 136.5)">
+        <g class="intro" style="--dx:153.3px; --dy:-22.4px; animation-delay:0.49s">
+          <circle class="wave" r="2.42" fill="hsl(201, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-1.4s" />
+        </g>
+      </g>
+      <g transform="translate(265.1, 136.5)">
+        <g class="intro" style="--dx:138.7px; --dy:-22.4px; animation-delay:0.44s">
+          <circle class="wave" r="2.42" fill="hsl(204, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-1.54s" />
+        </g>
+      </g>
+      <g transform="translate(284.5, 136.5)">
+        <g class="intro" style="--dx:124.1px; --dy:-22.4px; animation-delay:0.4s">
+          <circle class="wave" r="2.42" fill="hsl(207, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-1.68s" />
+        </g>
+      </g>
+      <g transform="translate(304, 136.5)">
+        <g class="intro" style="--dx:109.5px; --dy:-22.4px; animation-delay:0.36s">
+          <circle class="wave" r="2.42" fill="hsl(209, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-1.82s" />
+        </g>
+      </g>
+      <g transform="translate(323.5, 136.5)">
+        <g class="intro" style="--dx:94.9px; --dy:-22.4px; animation-delay:0.32s">
+          <circle class="wave" r="2.42" fill="hsl(212, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-1.96s" />
+        </g>
+      </g>
+      <g transform="translate(342.9, 136.5)">
+        <g class="intro" style="--dx:80.3px; --dy:-22.4px; animation-delay:0.28s">
+          <circle class="wave" r="2.42" fill="hsl(215, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-2.1s" />
+        </g>
+      </g>
+      <g transform="translate(362.4, 136.5)">
+        <g class="intro" style="--dx:65.7px; --dy:-22.4px; animation-delay:0.25s">
+          <circle class="wave" r="2.42" fill="hsl(218, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-2.24s" />
+        </g>
+      </g>
+      <g transform="translate(381.9, 136.5)">
+        <g class="intro" style="--dx:51.1px; --dy:-22.4px; animation-delay:0.21s">
+          <circle class="wave" r="2.42" fill="hsl(221, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-2.38s" />
+        </g>
+      </g>
+      <g transform="translate(401.3, 136.5)">
+        <g class="intro" style="--dx:36.5px; --dy:-22.4px; animation-delay:0.19s">
+          <circle class="wave" r="2.42" fill="hsl(224, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-2.52s" />
+        </g>
+      </g>
+      <g transform="translate(420.8, 136.5)">
+        <g class="intro" style="--dx:21.9px; --dy:-22.4px; animation-delay:0.16s">
+          <circle class="wave" r="2.42" fill="hsl(227, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-2.66s" />
+        </g>
+      </g>
+      <g transform="translate(440.3, 136.5)">
+        <g class="intro" style="--dx:7.3px; --dy:-22.4px; animation-delay:0.15s">
+          <circle class="wave" r="2.42" fill="hsl(230, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-2.8s" />
+        </g>
+      </g>
+      <g transform="translate(459.7, 136.5)">
+        <g class="intro" style="--dx:-7.3px; --dy:-22.4px; animation-delay:0.15s">
+          <circle class="wave" r="2.42" fill="hsl(233, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-2.94s" />
+        </g>
+      </g>
+      <g transform="translate(479.2, 136.5)">
+        <g class="intro" style="--dx:-21.9px; --dy:-22.4px; animation-delay:0.16s">
+          <circle class="wave" r="2.42" fill="hsl(235, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(498.7, 136.5)">
+        <g class="intro" style="--dx:-36.5px; --dy:-22.4px; animation-delay:0.19s">
+          <circle class="wave" r="2.42" fill="hsl(238, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(518.1, 136.5)">
+        <g class="intro" style="--dx:-51.1px; --dy:-22.4px; animation-delay:0.21s">
+          <circle class="wave" r="2.42" fill="hsl(241, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(537.6, 136.5)">
+        <g class="intro" style="--dx:-65.7px; --dy:-22.4px; animation-delay:0.25s">
+          <circle class="wave" r="2.42" fill="hsl(244, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(557.1, 136.5)">
+        <g class="intro" style="--dx:-80.3px; --dy:-22.4px; animation-delay:0.28s">
+          <circle class="wave" r="2.42" fill="hsl(247, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-3.64s" />
+        </g>
+      </g>
+      <g transform="translate(576.5, 136.5)">
+        <g class="intro" style="--dx:-94.9px; --dy:-22.4px; animation-delay:0.32s">
+          <circle class="wave" r="2.42" fill="hsl(250, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-3.78s" />
+        </g>
+      </g>
+      <g transform="translate(596, 136.5)">
+        <g class="intro" style="--dx:-109.5px; --dy:-22.4px; animation-delay:0.36s">
+          <circle class="wave" r="2.42" fill="hsl(253, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-3.92s" />
+        </g>
+      </g>
+      <g transform="translate(615.5, 136.5)">
+        <g class="intro" style="--dx:-124.1px; --dy:-22.4px; animation-delay:0.4s">
+          <circle class="wave" r="2.42" fill="hsl(256, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-4.06s" />
+        </g>
+      </g>
+      <g transform="translate(634.9, 136.5)">
+        <g class="intro" style="--dx:-138.7px; --dy:-22.4px; animation-delay:0.44s">
+          <circle class="wave" r="2.42" fill="hsl(258, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-4.2s" />
+        </g>
+      </g>
+      <g transform="translate(654.4, 136.5)">
+        <g class="intro" style="--dx:-153.3px; --dy:-22.4px; animation-delay:0.49s">
+          <circle class="wave" r="2.42" fill="hsl(261, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-4.34s" />
+        </g>
+      </g>
+      <g transform="translate(673.9, 136.5)">
+        <g class="intro" style="--dx:-167.9px; --dy:-22.4px; animation-delay:0.53s">
+          <circle class="wave" r="2.42" fill="hsl(264, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-4.48s" />
+        </g>
+      </g>
+      <g transform="translate(693.3, 136.5)">
+        <g class="intro" style="--dx:-182.5px; --dy:-22.4px; animation-delay:0.57s">
+          <circle class="wave" r="2.42" fill="hsl(267, 95%, 63%)"
+            style="--amp-neg:-9.9px; --amp-pos:9.9px; --op-min:0.28; --op-max:0.6; animation-delay:-4.62s" />
+        </g>
+      </g>
+      <g transform="translate(188, 143.5)">
+        <g class="intro" style="--dx:196.5px; --dy:-27.6px; animation-delay:0.55s">
+          <circle class="wave" r="2.51" fill="hsl(195, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-1.4s" />
+        </g>
+      </g>
+      <g transform="translate(209, 143.5)">
+        <g class="intro" style="--dx:180.8px; --dy:-27.6px; animation-delay:0.51s">
+          <circle class="wave" r="2.51" fill="hsl(198, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-1.54s" />
+        </g>
+      </g>
+      <g transform="translate(229.9, 143.5)">
+        <g class="intro" style="--dx:165.1px; --dy:-27.6px; animation-delay:0.46s">
+          <circle class="wave" r="2.51" fill="hsl(201, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-1.68s" />
+        </g>
+      </g>
+      <g transform="translate(250.9, 143.5)">
+        <g class="intro" style="--dx:149.3px; --dy:-27.6px; animation-delay:0.42s">
+          <circle class="wave" r="2.51" fill="hsl(204, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-1.82s" />
+        </g>
+      </g>
+      <g transform="translate(271.9, 143.5)">
+        <g class="intro" style="--dx:133.6px; --dy:-27.6px; animation-delay:0.38s">
+          <circle class="wave" r="2.51" fill="hsl(207, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-1.96s" />
+        </g>
+      </g>
+      <g transform="translate(292.8, 143.5)">
+        <g class="intro" style="--dx:117.9px; --dy:-27.6px; animation-delay:0.33s">
+          <circle class="wave" r="2.51" fill="hsl(209, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-2.1s" />
+        </g>
+      </g>
+      <g transform="translate(313.8, 143.5)">
+        <g class="intro" style="--dx:102.1px; --dy:-27.6px; animation-delay:0.29s">
+          <circle class="wave" r="2.51" fill="hsl(212, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-2.24s" />
+        </g>
+      </g>
+      <g transform="translate(334.7, 143.5)">
+        <g class="intro" style="--dx:86.5px; --dy:-27.6px; animation-delay:0.25s">
+          <circle class="wave" r="2.51" fill="hsl(215, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-2.38s" />
+        </g>
+      </g>
+      <g transform="translate(355.7, 143.5)">
+        <g class="intro" style="--dx:70.7px; --dy:-27.6px; animation-delay:0.2s">
+          <circle class="wave" r="2.51" fill="hsl(218, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-2.52s" />
+        </g>
+      </g>
+      <g transform="translate(376.6, 143.5)">
+        <g class="intro" style="--dx:55px; --dy:-27.6px; animation-delay:0.16s">
+          <circle class="wave" r="2.51" fill="hsl(221, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-2.66s" />
+        </g>
+      </g>
+      <g transform="translate(397.6, 143.5)">
+        <g class="intro" style="--dx:39.3px; --dy:-27.6px; animation-delay:0.12s">
+          <circle class="wave" r="2.51" fill="hsl(224, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-2.8s" />
+        </g>
+      </g>
+      <g transform="translate(418.6, 143.5)">
+        <g class="intro" style="--dx:23.5px; --dy:-27.6px; animation-delay:0.08s">
+          <circle class="wave" r="2.51" fill="hsl(227, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-2.94s" />
+        </g>
+      </g>
+      <g transform="translate(439.5, 143.5)">
+        <g class="intro" style="--dx:7.9px; --dy:-27.6px; animation-delay:0.05s">
+          <circle class="wave" r="2.51" fill="hsl(230, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(460.5, 143.5)">
+        <g class="intro" style="--dx:-7.9px; --dy:-27.6px; animation-delay:0.05s">
+          <circle class="wave" r="2.51" fill="hsl(233, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(481.4, 143.5)">
+        <g class="intro" style="--dx:-23.5px; --dy:-27.6px; animation-delay:0.08s">
+          <circle class="wave" r="2.51" fill="hsl(235, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(502.4, 143.5)">
+        <g class="intro" style="--dx:-39.3px; --dy:-27.6px; animation-delay:0.12s">
+          <circle class="wave" r="2.51" fill="hsl(238, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(523.4, 143.5)">
+        <g class="intro" style="--dx:-55px; --dy:-27.6px; animation-delay:0.16s">
+          <circle class="wave" r="2.51" fill="hsl(241, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-3.64s" />
+        </g>
+      </g>
+      <g transform="translate(544.3, 143.5)">
+        <g class="intro" style="--dx:-70.7px; --dy:-27.6px; animation-delay:0.2s">
+          <circle class="wave" r="2.51" fill="hsl(244, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-3.78s" />
+        </g>
+      </g>
+      <g transform="translate(565.3, 143.5)">
+        <g class="intro" style="--dx:-86.5px; --dy:-27.6px; animation-delay:0.25s">
+          <circle class="wave" r="2.51" fill="hsl(247, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-3.92s" />
+        </g>
+      </g>
+      <g transform="translate(586.2, 143.5)">
+        <g class="intro" style="--dx:-102.2px; --dy:-27.6px; animation-delay:0.29s">
+          <circle class="wave" r="2.51" fill="hsl(250, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-4.06s" />
+        </g>
+      </g>
+      <g transform="translate(607.2, 143.5)">
+        <g class="intro" style="--dx:-117.9px; --dy:-27.6px; animation-delay:0.33s">
+          <circle class="wave" r="2.51" fill="hsl(253, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-4.2s" />
+        </g>
+      </g>
+      <g transform="translate(628.1, 143.5)">
+        <g class="intro" style="--dx:-133.6px; --dy:-27.6px; animation-delay:0.38s">
+          <circle class="wave" r="2.51" fill="hsl(256, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-4.34s" />
+        </g>
+      </g>
+      <g transform="translate(649.1, 143.5)">
+        <g class="intro" style="--dx:-149.3px; --dy:-27.6px; animation-delay:0.42s">
+          <circle class="wave" r="2.51" fill="hsl(258, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-4.48s" />
+        </g>
+      </g>
+      <g transform="translate(670.1, 143.5)">
+        <g class="intro" style="--dx:-165.1px; --dy:-27.6px; animation-delay:0.46s">
+          <circle class="wave" r="2.51" fill="hsl(261, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-4.62s" />
+        </g>
+      </g>
+      <g transform="translate(691, 143.5)">
+        <g class="intro" style="--dx:-180.8px; --dy:-27.6px; animation-delay:0.51s">
+          <circle class="wave" r="2.51" fill="hsl(264, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-4.76s" />
+        </g>
+      </g>
+      <g transform="translate(712, 143.5)">
+        <g class="intro" style="--dx:-196.5px; --dy:-27.6px; animation-delay:0.55s">
+          <circle class="wave" r="2.51" fill="hsl(267, 95%, 64%)"
+            style="--amp-neg:-10.7px; --amp-pos:10.7px; --op-min:0.29; --op-max:0.62; animation-delay:-4.9s" />
+        </g>
+      </g>
+      <g transform="translate(166.3, 151.7)">
+        <g class="intro" style="--dx:212.8px; --dy:-33.8px; animation-delay:0.55s">
+          <circle class="wave" r="2.62" fill="hsl(195, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-1.68s" />
+        </g>
+      </g>
+      <g transform="translate(189, 151.7)">
+        <g class="intro" style="--dx:195.8px; --dy:-33.8px; animation-delay:0.51s">
+          <circle class="wave" r="2.62" fill="hsl(198, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-1.82s" />
+        </g>
+      </g>
+      <g transform="translate(211.7, 151.7)">
+        <g class="intro" style="--dx:178.7px; --dy:-33.8px; animation-delay:0.46s">
+          <circle class="wave" r="2.62" fill="hsl(201, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-1.96s" />
+        </g>
+      </g>
+      <g transform="translate(234.4, 151.7)">
+        <g class="intro" style="--dx:161.7px; --dy:-33.8px; animation-delay:0.42s">
+          <circle class="wave" r="2.62" fill="hsl(204, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-2.1s" />
+        </g>
+      </g>
+      <g transform="translate(257.1, 151.7)">
+        <g class="intro" style="--dx:144.7px; --dy:-33.8px; animation-delay:0.38s">
+          <circle class="wave" r="2.62" fill="hsl(207, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-2.24s" />
+        </g>
+      </g>
+      <g transform="translate(279.8, 151.7)">
+        <g class="intro" style="--dx:127.6px; --dy:-33.8px; animation-delay:0.33s">
+          <circle class="wave" r="2.62" fill="hsl(209, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-2.38s" />
+        </g>
+      </g>
+      <g transform="translate(302.5, 151.7)">
+        <g class="intro" style="--dx:110.6px; --dy:-33.8px; animation-delay:0.29s">
+          <circle class="wave" r="2.62" fill="hsl(212, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-2.52s" />
+        </g>
+      </g>
+      <g transform="translate(325.2, 151.7)">
+        <g class="intro" style="--dx:93.6px; --dy:-33.8px; animation-delay:0.25s">
+          <circle class="wave" r="2.62" fill="hsl(215, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-2.66s" />
+        </g>
+      </g>
+      <g transform="translate(347.9, 151.7)">
+        <g class="intro" style="--dx:76.6px; --dy:-33.8px; animation-delay:0.2s">
+          <circle class="wave" r="2.62" fill="hsl(218, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-2.8s" />
+        </g>
+      </g>
+      <g transform="translate(370.6, 151.7)">
+        <g class="intro" style="--dx:59.5px; --dy:-33.8px; animation-delay:0.16s">
+          <circle class="wave" r="2.62" fill="hsl(221, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-2.94s" />
+        </g>
+      </g>
+      <g transform="translate(393.3, 151.7)">
+        <g class="intro" style="--dx:42.5px; --dy:-33.8px; animation-delay:0.12s">
+          <circle class="wave" r="2.62" fill="hsl(224, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(416, 151.7)">
+        <g class="intro" style="--dx:25.5px; --dy:-33.8px; animation-delay:0.08s">
+          <circle class="wave" r="2.62" fill="hsl(227, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(438.7, 151.7)">
+        <g class="intro" style="--dx:8.5px; --dy:-33.8px; animation-delay:0.05s">
+          <circle class="wave" r="2.62" fill="hsl(230, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(461.3, 151.7)">
+        <g class="intro" style="--dx:-8.5px; --dy:-33.8px; animation-delay:0.05s">
+          <circle class="wave" r="2.62" fill="hsl(233, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(484, 151.7)">
+        <g class="intro" style="--dx:-25.5px; --dy:-33.8px; animation-delay:0.08s">
+          <circle class="wave" r="2.62" fill="hsl(235, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-3.64s" />
+        </g>
+      </g>
+      <g transform="translate(506.7, 151.7)">
+        <g class="intro" style="--dx:-42.5px; --dy:-33.8px; animation-delay:0.12s">
+          <circle class="wave" r="2.62" fill="hsl(238, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-3.78s" />
+        </g>
+      </g>
+      <g transform="translate(529.4, 151.7)">
+        <g class="intro" style="--dx:-59.5px; --dy:-33.8px; animation-delay:0.16s">
+          <circle class="wave" r="2.62" fill="hsl(241, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-3.92s" />
+        </g>
+      </g>
+      <g transform="translate(552.1, 151.7)">
+        <g class="intro" style="--dx:-76.6px; --dy:-33.8px; animation-delay:0.2s">
+          <circle class="wave" r="2.62" fill="hsl(244, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-4.06s" />
+        </g>
+      </g>
+      <g transform="translate(574.8, 151.7)">
+        <g class="intro" style="--dx:-93.6px; --dy:-33.8px; animation-delay:0.25s">
+          <circle class="wave" r="2.62" fill="hsl(247, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-4.2s" />
+        </g>
+      </g>
+      <g transform="translate(597.5, 151.7)">
+        <g class="intro" style="--dx:-110.6px; --dy:-33.8px; animation-delay:0.29s">
+          <circle class="wave" r="2.62" fill="hsl(250, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-4.34s" />
+        </g>
+      </g>
+      <g transform="translate(620.2, 151.7)">
+        <g class="intro" style="--dx:-127.7px; --dy:-33.8px; animation-delay:0.33s">
+          <circle class="wave" r="2.62" fill="hsl(253, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-4.48s" />
+        </g>
+      </g>
+      <g transform="translate(642.9, 151.7)">
+        <g class="intro" style="--dx:-144.7px; --dy:-33.8px; animation-delay:0.38s">
+          <circle class="wave" r="2.62" fill="hsl(256, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-4.62s" />
+        </g>
+      </g>
+      <g transform="translate(665.6, 151.7)">
+        <g class="intro" style="--dx:-161.7px; --dy:-33.8px; animation-delay:0.42s">
+          <circle class="wave" r="2.62" fill="hsl(258, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-4.76s" />
+        </g>
+      </g>
+      <g transform="translate(688.3, 151.7)">
+        <g class="intro" style="--dx:-178.7px; --dy:-33.8px; animation-delay:0.46s">
+          <circle class="wave" r="2.62" fill="hsl(261, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-4.9s" />
+        </g>
+      </g>
+      <g transform="translate(711, 151.7)">
+        <g class="intro" style="--dx:-195.8px; --dy:-33.8px; animation-delay:0.51s">
+          <circle class="wave" r="2.62" fill="hsl(264, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-5.04s" />
+        </g>
+      </g>
+      <g transform="translate(733.7, 151.7)">
+        <g class="intro" style="--dx:-212.8px; --dy:-33.8px; animation-delay:0.55s">
+          <circle class="wave" r="2.62" fill="hsl(267, 95%, 65%)"
+            style="--amp-neg:-11.6px; --amp-pos:11.6px; --op-min:0.31; --op-max:0.64; animation-delay:-5.18s" />
+        </g>
+      </g>
+      <g transform="translate(140.6, 161.4)">
+        <g class="intro" style="--dx:232px; --dy:-41.1px; animation-delay:0.57s">
+          <circle class="wave" r="2.75" fill="hsl(195, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-1.96s" />
+        </g>
+      </g>
+      <g transform="translate(165.4, 161.4)">
+        <g class="intro" style="--dx:213.5px; --dy:-41.1px; animation-delay:0.53s">
+          <circle class="wave" r="2.75" fill="hsl(198, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-2.1s" />
+        </g>
+      </g>
+      <g transform="translate(190.1, 161.4)">
+        <g class="intro" style="--dx:194.9px; --dy:-41.1px; animation-delay:0.49s">
+          <circle class="wave" r="2.75" fill="hsl(201, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-2.24s" />
+        </g>
+      </g>
+      <g transform="translate(214.9, 161.4)">
+        <g class="intro" style="--dx:176.3px; --dy:-41.1px; animation-delay:0.44s">
+          <circle class="wave" r="2.75" fill="hsl(204, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-2.38s" />
+        </g>
+      </g>
+      <g transform="translate(239.6, 161.4)">
+        <g class="intro" style="--dx:157.8px; --dy:-41.1px; animation-delay:0.4s">
+          <circle class="wave" r="2.75" fill="hsl(207, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-2.52s" />
+        </g>
+      </g>
+      <g transform="translate(264.4, 161.4)">
+        <g class="intro" style="--dx:139.2px; --dy:-41.1px; animation-delay:0.36s">
+          <circle class="wave" r="2.75" fill="hsl(209, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-2.66s" />
+        </g>
+      </g>
+      <g transform="translate(289.1, 161.4)">
+        <g class="intro" style="--dx:120.7px; --dy:-41.1px; animation-delay:0.32s">
+          <circle class="wave" r="2.75" fill="hsl(212, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-2.8s" />
+        </g>
+      </g>
+      <g transform="translate(313.9, 161.4)">
+        <g class="intro" style="--dx:102.1px; --dy:-41.1px; animation-delay:0.28s">
+          <circle class="wave" r="2.75" fill="hsl(215, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-2.94s" />
+        </g>
+      </g>
+      <g transform="translate(338.6, 161.4)">
+        <g class="intro" style="--dx:83.5px; --dy:-41.1px; animation-delay:0.25s">
+          <circle class="wave" r="2.75" fill="hsl(218, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(363.4, 161.4)">
+        <g class="intro" style="--dx:65px; --dy:-41.1px; animation-delay:0.21s">
+          <circle class="wave" r="2.75" fill="hsl(221, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(388.1, 161.4)">
+        <g class="intro" style="--dx:46.4px; --dy:-41.1px; animation-delay:0.19s">
+          <circle class="wave" r="2.75" fill="hsl(224, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(412.9, 161.4)">
+        <g class="intro" style="--dx:27.8px; --dy:-41.1px; animation-delay:0.16s">
+          <circle class="wave" r="2.75" fill="hsl(227, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(437.6, 161.4)">
+        <g class="intro" style="--dx:9.3px; --dy:-41.1px; animation-delay:0.15s">
+          <circle class="wave" r="2.75" fill="hsl(230, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-3.64s" />
+        </g>
+      </g>
+      <g transform="translate(462.4, 161.4)">
+        <g class="intro" style="--dx:-9.3px; --dy:-41.1px; animation-delay:0.15s">
+          <circle class="wave" r="2.75" fill="hsl(233, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-3.78s" />
+        </g>
+      </g>
+      <g transform="translate(487.1, 161.4)">
+        <g class="intro" style="--dx:-27.8px; --dy:-41.1px; animation-delay:0.16s">
+          <circle class="wave" r="2.75" fill="hsl(235, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-3.92s" />
+        </g>
+      </g>
+      <g transform="translate(511.9, 161.4)">
+        <g class="intro" style="--dx:-46.4px; --dy:-41.1px; animation-delay:0.19s">
+          <circle class="wave" r="2.75" fill="hsl(238, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-4.06s" />
+        </g>
+      </g>
+      <g transform="translate(536.6, 161.4)">
+        <g class="intro" style="--dx:-65px; --dy:-41.1px; animation-delay:0.21s">
+          <circle class="wave" r="2.75" fill="hsl(241, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-4.2s" />
+        </g>
+      </g>
+      <g transform="translate(561.4, 161.4)">
+        <g class="intro" style="--dx:-83.5px; --dy:-41.1px; animation-delay:0.25s">
+          <circle class="wave" r="2.75" fill="hsl(244, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-4.34s" />
+        </g>
+      </g>
+      <g transform="translate(586.1, 161.4)">
+        <g class="intro" style="--dx:-102.1px; --dy:-41.1px; animation-delay:0.28s">
+          <circle class="wave" r="2.75" fill="hsl(247, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-4.48s" />
+        </g>
+      </g>
+      <g transform="translate(610.9, 161.4)">
+        <g class="intro" style="--dx:-120.7px; --dy:-41.1px; animation-delay:0.32s">
+          <circle class="wave" r="2.75" fill="hsl(250, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-4.62s" />
+        </g>
+      </g>
+      <g transform="translate(635.6, 161.4)">
+        <g class="intro" style="--dx:-139.2px; --dy:-41.1px; animation-delay:0.36s">
+          <circle class="wave" r="2.75" fill="hsl(253, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-4.76s" />
+        </g>
+      </g>
+      <g transform="translate(660.4, 161.4)">
+        <g class="intro" style="--dx:-157.8px; --dy:-41.1px; animation-delay:0.4s">
+          <circle class="wave" r="2.75" fill="hsl(256, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-4.9s" />
+        </g>
+      </g>
+      <g transform="translate(685.1, 161.4)">
+        <g class="intro" style="--dx:-176.3px; --dy:-41.1px; animation-delay:0.44s">
+          <circle class="wave" r="2.75" fill="hsl(258, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-5.04s" />
+        </g>
+      </g>
+      <g transform="translate(709.9, 161.4)">
+        <g class="intro" style="--dx:-194.9px; --dy:-41.1px; animation-delay:0.49s">
+          <circle class="wave" r="2.75" fill="hsl(261, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-5.18s" />
+        </g>
+      </g>
+      <g transform="translate(734.6, 161.4)">
+        <g class="intro" style="--dx:-213.5px; --dy:-41.1px; animation-delay:0.53s">
+          <circle class="wave" r="2.75" fill="hsl(264, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-5.32s" />
+        </g>
+      </g>
+      <g transform="translate(759.4, 161.4)">
+        <g class="intro" style="--dx:-232px; --dy:-41.1px; animation-delay:0.57s">
+          <circle class="wave" r="2.75" fill="hsl(267, 95%, 66%)"
+            style="--amp-neg:-12.6px; --amp-pos:12.6px; --op-min:0.32; --op-max:0.67; animation-delay:-5.46s" />
+        </g>
+      </g>
+      <g transform="translate(109.8, 173)">
+        <g class="intro" style="--dx:255.1px; --dy:-49.8px; animation-delay:0.6s">
+          <circle class="wave" r="2.91" fill="hsl(195, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-2.24s" />
+        </g>
+      </g>
+      <g transform="translate(137.1, 173)">
+        <g class="intro" style="--dx:234.7px; --dy:-49.8px; animation-delay:0.56s">
+          <circle class="wave" r="2.91" fill="hsl(198, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-2.38s" />
+        </g>
+      </g>
+      <g transform="translate(164.3, 173)">
+        <g class="intro" style="--dx:214.3px; --dy:-49.8px; animation-delay:0.53s">
+          <circle class="wave" r="2.91" fill="hsl(201, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-2.52s" />
+        </g>
+      </g>
+      <g transform="translate(191.5, 173)">
+        <g class="intro" style="--dx:193.9px; --dy:-49.8px; animation-delay:0.49s">
+          <circle class="wave" r="2.91" fill="hsl(204, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-2.66s" />
+        </g>
+      </g>
+      <g transform="translate(218.7, 173)">
+        <g class="intro" style="--dx:173.5px; --dy:-49.8px; animation-delay:0.45s">
+          <circle class="wave" r="2.91" fill="hsl(207, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-2.8s" />
+        </g>
+      </g>
+      <g transform="translate(245.9, 173)">
+        <g class="intro" style="--dx:153.1px; --dy:-49.8px; animation-delay:0.41s">
+          <circle class="wave" r="2.91" fill="hsl(209, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-2.94s" />
+        </g>
+      </g>
+      <g transform="translate(273.1, 173)">
+        <g class="intro" style="--dx:132.7px; --dy:-49.8px; animation-delay:0.38s">
+          <circle class="wave" r="2.91" fill="hsl(212, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(300.3, 173)">
+        <g class="intro" style="--dx:112.3px; --dy:-49.8px; animation-delay:0.35s">
+          <circle class="wave" r="2.91" fill="hsl(215, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(327.5, 173)">
+        <g class="intro" style="--dx:91.9px; --dy:-49.8px; animation-delay:0.32s">
+          <circle class="wave" r="2.91" fill="hsl(218, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(354.8, 173)">
+        <g class="intro" style="--dx:71.4px; --dy:-49.8px; animation-delay:0.29s">
+          <circle class="wave" r="2.91" fill="hsl(221, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(382, 173)">
+        <g class="intro" style="--dx:51px; --dy:-49.8px; animation-delay:0.27s">
+          <circle class="wave" r="2.91" fill="hsl(224, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-3.64s" />
+        </g>
+      </g>
+      <g transform="translate(409.2, 173)">
+        <g class="intro" style="--dx:30.6px; --dy:-49.8px; animation-delay:0.26s">
+          <circle class="wave" r="2.91" fill="hsl(227, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-3.78s" />
+        </g>
+      </g>
+      <g transform="translate(436.4, 173)">
+        <g class="intro" style="--dx:10.2px; --dy:-49.8px; animation-delay:0.25s">
+          <circle class="wave" r="2.91" fill="hsl(230, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-3.92s" />
+        </g>
+      </g>
+      <g transform="translate(463.6, 173)">
+        <g class="intro" style="--dx:-10.2px; --dy:-49.8px; animation-delay:0.25s">
+          <circle class="wave" r="2.91" fill="hsl(233, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-4.06s" />
+        </g>
+      </g>
+      <g transform="translate(490.8, 173)">
+        <g class="intro" style="--dx:-30.6px; --dy:-49.8px; animation-delay:0.26s">
+          <circle class="wave" r="2.91" fill="hsl(235, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-4.2s" />
+        </g>
+      </g>
+      <g transform="translate(518, 173)">
+        <g class="intro" style="--dx:-51px; --dy:-49.8px; animation-delay:0.27s">
+          <circle class="wave" r="2.91" fill="hsl(238, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-4.34s" />
+        </g>
+      </g>
+      <g transform="translate(545.2, 173)">
+        <g class="intro" style="--dx:-71.4px; --dy:-49.8px; animation-delay:0.29s">
+          <circle class="wave" r="2.91" fill="hsl(241, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-4.48s" />
+        </g>
+      </g>
+      <g transform="translate(572.5, 173)">
+        <g class="intro" style="--dx:-91.9px; --dy:-49.8px; animation-delay:0.32s">
+          <circle class="wave" r="2.91" fill="hsl(244, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-4.62s" />
+        </g>
+      </g>
+      <g transform="translate(599.7, 173)">
+        <g class="intro" style="--dx:-112.3px; --dy:-49.8px; animation-delay:0.35s">
+          <circle class="wave" r="2.91" fill="hsl(247, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-4.76s" />
+        </g>
+      </g>
+      <g transform="translate(626.9, 173)">
+        <g class="intro" style="--dx:-132.7px; --dy:-49.8px; animation-delay:0.38s">
+          <circle class="wave" r="2.91" fill="hsl(250, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-4.9s" />
+        </g>
+      </g>
+      <g transform="translate(654.1, 173)">
+        <g class="intro" style="--dx:-153.1px; --dy:-49.8px; animation-delay:0.41s">
+          <circle class="wave" r="2.91" fill="hsl(253, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-5.04s" />
+        </g>
+      </g>
+      <g transform="translate(681.3, 173)">
+        <g class="intro" style="--dx:-173.5px; --dy:-49.8px; animation-delay:0.45s">
+          <circle class="wave" r="2.91" fill="hsl(256, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-5.18s" />
+        </g>
+      </g>
+      <g transform="translate(708.5, 173)">
+        <g class="intro" style="--dx:-193.9px; --dy:-49.8px; animation-delay:0.49s">
+          <circle class="wave" r="2.91" fill="hsl(258, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-5.32s" />
+        </g>
+      </g>
+      <g transform="translate(735.7, 173)">
+        <g class="intro" style="--dx:-214.3px; --dy:-49.8px; animation-delay:0.53s">
+          <circle class="wave" r="2.91" fill="hsl(261, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-5.46s" />
+        </g>
+      </g>
+      <g transform="translate(762.9, 173)">
+        <g class="intro" style="--dx:-234.7px; --dy:-49.8px; animation-delay:0.56s">
+          <circle class="wave" r="2.91" fill="hsl(264, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-5.6s" />
+        </g>
+      </g>
+      <g transform="translate(790.2, 173)">
+        <g class="intro" style="--dx:-255.2px; --dy:-49.8px; animation-delay:0.6s">
+          <circle class="wave" r="2.91" fill="hsl(267, 95%, 67%)"
+            style="--amp-neg:-13.9px; --amp-pos:13.9px; --op-min:0.34; --op-max:0.7; animation-delay:-5.74s" />
+        </g>
+      </g>
+      <g transform="translate(72.3, 187.1)">
+        <g class="intro" style="--dx:283.3px; --dy:-60.3px; animation-delay:0.65s">
+          <circle class="wave" r="3.09" fill="hsl(195, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-2.52s" />
+        </g>
+      </g>
+      <g transform="translate(102.5, 187.1)">
+        <g class="intro" style="--dx:260.6px; --dy:-60.3px; animation-delay:0.62s">
+          <circle class="wave" r="3.09" fill="hsl(198, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-2.66s" />
+        </g>
+      </g>
+      <g transform="translate(132.7, 187.1)">
+        <g class="intro" style="--dx:238px; --dy:-60.3px; animation-delay:0.58s">
+          <circle class="wave" r="3.09" fill="hsl(201, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-2.8s" />
+        </g>
+      </g>
+      <g transform="translate(162.9, 187.1)">
+        <g class="intro" style="--dx:215.3px; --dy:-60.3px; animation-delay:0.55s">
+          <circle class="wave" r="3.09" fill="hsl(204, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-2.94s" />
+        </g>
+      </g>
+      <g transform="translate(193.1, 187.1)">
+        <g class="intro" style="--dx:192.7px; --dy:-60.3px; animation-delay:0.51s">
+          <circle class="wave" r="3.09" fill="hsl(207, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(223.4, 187.1)">
+        <g class="intro" style="--dx:169.9px; --dy:-60.3px; animation-delay:0.48s">
+          <circle class="wave" r="3.09" fill="hsl(209, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(253.6, 187.1)">
+        <g class="intro" style="--dx:147.3px; --dy:-60.3px; animation-delay:0.45s">
+          <circle class="wave" r="3.09" fill="hsl(212, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(283.8, 187.1)">
+        <g class="intro" style="--dx:124.6px; --dy:-60.3px; animation-delay:0.43s">
+          <circle class="wave" r="3.09" fill="hsl(215, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(314, 187.1)">
+        <g class="intro" style="--dx:102px; --dy:-60.3px; animation-delay:0.4s">
+          <circle class="wave" r="3.09" fill="hsl(218, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-3.64s" />
+        </g>
+      </g>
+      <g transform="translate(344.2, 187.1)">
+        <g class="intro" style="--dx:79.4px; --dy:-60.3px; animation-delay:0.38s">
+          <circle class="wave" r="3.09" fill="hsl(221, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-3.78s" />
+        </g>
+      </g>
+      <g transform="translate(374.5, 187.1)">
+        <g class="intro" style="--dx:56.6px; --dy:-60.3px; animation-delay:0.37s">
+          <circle class="wave" r="3.09" fill="hsl(224, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-3.92s" />
+        </g>
+      </g>
+      <g transform="translate(404.7, 187.1)">
+        <g class="intro" style="--dx:34px; --dy:-60.3px; animation-delay:0.36s">
+          <circle class="wave" r="3.09" fill="hsl(227, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-4.06s" />
+        </g>
+      </g>
+      <g transform="translate(434.9, 187.1)">
+        <g class="intro" style="--dx:11.3px; --dy:-60.3px; animation-delay:0.35s">
+          <circle class="wave" r="3.09" fill="hsl(230, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-4.2s" />
+        </g>
+      </g>
+      <g transform="translate(465.1, 187.1)">
+        <g class="intro" style="--dx:-11.3px; --dy:-60.3px; animation-delay:0.35s">
+          <circle class="wave" r="3.09" fill="hsl(233, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-4.34s" />
+        </g>
+      </g>
+      <g transform="translate(495.3, 187.1)">
+        <g class="intro" style="--dx:-34px; --dy:-60.3px; animation-delay:0.36s">
+          <circle class="wave" r="3.09" fill="hsl(235, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-4.48s" />
+        </g>
+      </g>
+      <g transform="translate(525.5, 187.1)">
+        <g class="intro" style="--dx:-56.6px; --dy:-60.3px; animation-delay:0.37s">
+          <circle class="wave" r="3.09" fill="hsl(238, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-4.62s" />
+        </g>
+      </g>
+      <g transform="translate(555.8, 187.1)">
+        <g class="intro" style="--dx:-79.3px; --dy:-60.3px; animation-delay:0.38s">
+          <circle class="wave" r="3.09" fill="hsl(241, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-4.76s" />
+        </g>
+      </g>
+      <g transform="translate(586, 187.1)">
+        <g class="intro" style="--dx:-102px; --dy:-60.3px; animation-delay:0.4s">
+          <circle class="wave" r="3.09" fill="hsl(244, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-4.9s" />
+        </g>
+      </g>
+      <g transform="translate(616.2, 187.1)">
+        <g class="intro" style="--dx:-124.7px; --dy:-60.3px; animation-delay:0.43s">
+          <circle class="wave" r="3.09" fill="hsl(247, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-5.04s" />
+        </g>
+      </g>
+      <g transform="translate(646.4, 187.1)">
+        <g class="intro" style="--dx:-147.3px; --dy:-60.3px; animation-delay:0.45s">
+          <circle class="wave" r="3.09" fill="hsl(250, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-5.18s" />
+        </g>
+      </g>
+      <g transform="translate(676.6, 187.1)">
+        <g class="intro" style="--dx:-170px; --dy:-60.3px; animation-delay:0.48s">
+          <circle class="wave" r="3.09" fill="hsl(253, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-5.32s" />
+        </g>
+      </g>
+      <g transform="translate(706.9, 187.1)">
+        <g class="intro" style="--dx:-192.7px; --dy:-60.3px; animation-delay:0.51s">
+          <circle class="wave" r="3.09" fill="hsl(256, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-5.46s" />
+        </g>
+      </g>
+      <g transform="translate(737.1, 187.1)">
+        <g class="intro" style="--dx:-215.3px; --dy:-60.3px; animation-delay:0.55s">
+          <circle class="wave" r="3.09" fill="hsl(258, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-5.6s" />
+        </g>
+      </g>
+      <g transform="translate(767.3, 187.1)">
+        <g class="intro" style="--dx:-238px; --dy:-60.3px; animation-delay:0.58s">
+          <circle class="wave" r="3.09" fill="hsl(261, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-5.74s" />
+        </g>
+      </g>
+      <g transform="translate(797.5, 187.1)">
+        <g class="intro" style="--dx:-260.6px; --dy:-60.3px; animation-delay:0.62s">
+          <circle class="wave" r="3.09" fill="hsl(264, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-5.88s" />
+        </g>
+      </g>
+      <g transform="translate(827.7, 187.1)">
+        <g class="intro" style="--dx:-283.3px; --dy:-60.3px; animation-delay:0.65s">
+          <circle class="wave" r="3.09" fill="hsl(267, 95%, 68%)"
+            style="--amp-neg:-15.4px; --amp-pos:15.4px; --op-min:0.36; --op-max:0.73; animation-delay:-6.02s" />
+        </g>
+      </g>
+      <g transform="translate(25.3, 204.7)">
+        <g class="intro" style="--dx:318.5px; --dy:-73.5px; animation-delay:0.71s">
+          <circle class="wave" r="3.33" fill="hsl(195, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-2.8s" />
+        </g>
+      </g>
+      <g transform="translate(59.3, 204.7)">
+        <g class="intro" style="--dx:293px; --dy:-73.5px; animation-delay:0.68s">
+          <circle class="wave" r="3.33" fill="hsl(198, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-2.94s" />
+        </g>
+      </g>
+      <g transform="translate(93.3, 204.7)">
+        <g class="intro" style="--dx:267.5px; --dy:-73.5px; animation-delay:0.64s">
+          <circle class="wave" r="3.33" fill="hsl(201, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(127.3, 204.7)">
+        <g class="intro" style="--dx:242px; --dy:-73.5px; animation-delay:0.61s">
+          <circle class="wave" r="3.33" fill="hsl(204, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(161.2, 204.7)">
+        <g class="intro" style="--dx:216.6px; --dy:-73.5px; animation-delay:0.59s">
+          <circle class="wave" r="3.33" fill="hsl(207, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(195.2, 204.7)">
+        <g class="intro" style="--dx:191.1px; --dy:-73.5px; animation-delay:0.56s">
+          <circle class="wave" r="3.33" fill="hsl(209, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(229.2, 204.7)">
+        <g class="intro" style="--dx:165.6px; --dy:-73.5px; animation-delay:0.53s">
+          <circle class="wave" r="3.33" fill="hsl(212, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-3.64s" />
+        </g>
+      </g>
+      <g transform="translate(263.2, 204.7)">
+        <g class="intro" style="--dx:140.1px; --dy:-73.5px; animation-delay:0.51s">
+          <circle class="wave" r="3.33" fill="hsl(215, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-3.78s" />
+        </g>
+      </g>
+      <g transform="translate(297.1, 204.7)">
+        <g class="intro" style="--dx:114.7px; --dy:-73.5px; animation-delay:0.49s">
+          <circle class="wave" r="3.33" fill="hsl(218, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-3.92s" />
+        </g>
+      </g>
+      <g transform="translate(331.1, 204.7)">
+        <g class="intro" style="--dx:89.2px; --dy:-73.5px; animation-delay:0.48s">
+          <circle class="wave" r="3.33" fill="hsl(221, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-4.06s" />
+        </g>
+      </g>
+      <g transform="translate(365.1, 204.7)">
+        <g class="intro" style="--dx:63.7px; --dy:-73.5px; animation-delay:0.46s">
+          <circle class="wave" r="3.33" fill="hsl(224, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-4.2s" />
+        </g>
+      </g>
+      <g transform="translate(399, 204.7)">
+        <g class="intro" style="--dx:38.3px; --dy:-73.5px; animation-delay:0.45s">
+          <circle class="wave" r="3.33" fill="hsl(227, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-4.34s" />
+        </g>
+      </g>
+      <g transform="translate(433, 204.7)">
+        <g class="intro" style="--dx:12.8px; --dy:-73.5px; animation-delay:0.45s">
+          <circle class="wave" r="3.33" fill="hsl(230, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-4.48s" />
+        </g>
+      </g>
+      <g transform="translate(467, 204.7)">
+        <g class="intro" style="--dx:-12.8px; --dy:-73.5px; animation-delay:0.45s">
+          <circle class="wave" r="3.33" fill="hsl(233, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-4.62s" />
+        </g>
+      </g>
+      <g transform="translate(501, 204.7)">
+        <g class="intro" style="--dx:-38.3px; --dy:-73.5px; animation-delay:0.45s">
+          <circle class="wave" r="3.33" fill="hsl(235, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-4.76s" />
+        </g>
+      </g>
+      <g transform="translate(534.9, 204.7)">
+        <g class="intro" style="--dx:-63.7px; --dy:-73.5px; animation-delay:0.46s">
+          <circle class="wave" r="3.33" fill="hsl(238, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-4.9s" />
+        </g>
+      </g>
+      <g transform="translate(568.9, 204.7)">
+        <g class="intro" style="--dx:-89.2px; --dy:-73.5px; animation-delay:0.48s">
+          <circle class="wave" r="3.33" fill="hsl(241, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-5.04s" />
+        </g>
+      </g>
+      <g transform="translate(602.9, 204.7)">
+        <g class="intro" style="--dx:-114.7px; --dy:-73.5px; animation-delay:0.49s">
+          <circle class="wave" r="3.33" fill="hsl(244, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-5.18s" />
+        </g>
+      </g>
+      <g transform="translate(636.8, 204.7)">
+        <g class="intro" style="--dx:-140.1px; --dy:-73.5px; animation-delay:0.51s">
+          <circle class="wave" r="3.33" fill="hsl(247, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-5.32s" />
+        </g>
+      </g>
+      <g transform="translate(670.8, 204.7)">
+        <g class="intro" style="--dx:-165.6px; --dy:-73.5px; animation-delay:0.53s">
+          <circle class="wave" r="3.33" fill="hsl(250, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-5.46s" />
+        </g>
+      </g>
+      <g transform="translate(704.8, 204.7)">
+        <g class="intro" style="--dx:-191.1px; --dy:-73.5px; animation-delay:0.56s">
+          <circle class="wave" r="3.33" fill="hsl(253, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-5.6s" />
+        </g>
+      </g>
+      <g transform="translate(738.8, 204.7)">
+        <g class="intro" style="--dx:-216.6px; --dy:-73.5px; animation-delay:0.59s">
+          <circle class="wave" r="3.33" fill="hsl(256, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-5.74s" />
+        </g>
+      </g>
+      <g transform="translate(772.7, 204.7)">
+        <g class="intro" style="--dx:-242px; --dy:-73.5px; animation-delay:0.61s">
+          <circle class="wave" r="3.33" fill="hsl(258, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-5.88s" />
+        </g>
+      </g>
+      <g transform="translate(806.7, 204.7)">
+        <g class="intro" style="--dx:-267.5px; --dy:-73.5px; animation-delay:0.64s">
+          <circle class="wave" r="3.33" fill="hsl(261, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-6.02s" />
+        </g>
+      </g>
+      <g transform="translate(840.7, 204.7)">
+        <g class="intro" style="--dx:-293px; --dy:-73.5px; animation-delay:0.68s">
+          <circle class="wave" r="3.33" fill="hsl(264, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-6.16s" />
+        </g>
+      </g>
+      <g transform="translate(874.7, 204.7)">
+        <g class="intro" style="--dx:-318.5px; --dy:-73.5px; animation-delay:0.71s">
+          <circle class="wave" r="3.33" fill="hsl(267, 95%, 70%)"
+            style="--amp-neg:-17.3px; --amp-pos:17.3px; --op-min:0.38; --op-max:0.78; animation-delay:-6.3s" />
+        </g>
+      </g>
+      <g transform="translate(-34.9, 227.4)">
+        <g class="intro" style="--dx:363.7px; --dy:-90.6px; animation-delay:0.78s">
+          <circle class="wave" r="3.63" fill="hsl(195, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-3.08s" />
+        </g>
+      </g>
+      <g transform="translate(3.9, 227.4)">
+        <g class="intro" style="--dx:334.6px; --dy:-90.6px; animation-delay:0.75s">
+          <circle class="wave" r="3.63" fill="hsl(198, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-3.22s" />
+        </g>
+      </g>
+      <g transform="translate(42.7, 227.4)">
+        <g class="intro" style="--dx:305.5px; --dy:-90.6px; animation-delay:0.72s">
+          <circle class="wave" r="3.63" fill="hsl(201, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-3.36s" />
+        </g>
+      </g>
+      <g transform="translate(81.5, 227.4)">
+        <g class="intro" style="--dx:276.4px; --dy:-90.6px; animation-delay:0.69s">
+          <circle class="wave" r="3.63" fill="hsl(204, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-3.5s" />
+        </g>
+      </g>
+      <g transform="translate(120.3, 227.4)">
+        <g class="intro" style="--dx:247.3px; --dy:-90.6px; animation-delay:0.67s">
+          <circle class="wave" r="3.63" fill="hsl(207, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-3.64s" />
+        </g>
+      </g>
+      <g transform="translate(159.1, 227.4)">
+        <g class="intro" style="--dx:218.2px; --dy:-90.6px; animation-delay:0.64s">
+          <circle class="wave" r="3.63" fill="hsl(209, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-3.78s" />
+        </g>
+      </g>
+      <g transform="translate(197.9, 227.4)">
+        <g class="intro" style="--dx:189.1px; --dy:-90.6px; animation-delay:0.62s">
+          <circle class="wave" r="3.63" fill="hsl(212, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-3.92s" />
+        </g>
+      </g>
+      <g transform="translate(236.7, 227.4)">
+        <g class="intro" style="--dx:160px; --dy:-90.6px; animation-delay:0.6s">
+          <circle class="wave" r="3.63" fill="hsl(215, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-4.06s" />
+        </g>
+      </g>
+      <g transform="translate(275.4, 227.4)">
+        <g class="intro" style="--dx:131px; --dy:-90.6px; animation-delay:0.58s">
+          <circle class="wave" r="3.63" fill="hsl(218, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-4.2s" />
+        </g>
+      </g>
+      <g transform="translate(314.2, 227.4)">
+        <g class="intro" style="--dx:101.9px; --dy:-90.6px; animation-delay:0.57s">
+          <circle class="wave" r="3.63" fill="hsl(221, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-4.34s" />
+        </g>
+      </g>
+      <g transform="translate(353, 227.4)">
+        <g class="intro" style="--dx:72.8px; --dy:-90.6px; animation-delay:0.56s">
+          <circle class="wave" r="3.63" fill="hsl(224, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-4.48s" />
+        </g>
+      </g>
+      <g transform="translate(391.8, 227.4)">
+        <g class="intro" style="--dx:43.6px; --dy:-90.6px; animation-delay:0.55s">
+          <circle class="wave" r="3.63" fill="hsl(227, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-4.62s" />
+        </g>
+      </g>
+      <g transform="translate(430.6, 227.4)">
+        <g class="intro" style="--dx:14.5px; --dy:-90.6px; animation-delay:0.55s">
+          <circle class="wave" r="3.63" fill="hsl(230, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-4.76s" />
+        </g>
+      </g>
+      <g transform="translate(469.4, 227.4)">
+        <g class="intro" style="--dx:-14.5px; --dy:-90.6px; animation-delay:0.55s">
+          <circle class="wave" r="3.63" fill="hsl(233, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-4.9s" />
+        </g>
+      </g>
+      <g transform="translate(508.2, 227.4)">
+        <g class="intro" style="--dx:-43.6px; --dy:-90.6px; animation-delay:0.55s">
+          <circle class="wave" r="3.63" fill="hsl(235, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-5.04s" />
+        </g>
+      </g>
+      <g transform="translate(547, 227.4)">
+        <g class="intro" style="--dx:-72.8px; --dy:-90.6px; animation-delay:0.56s">
+          <circle class="wave" r="3.63" fill="hsl(238, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-5.18s" />
+        </g>
+      </g>
+      <g transform="translate(585.8, 227.4)">
+        <g class="intro" style="--dx:-101.8px; --dy:-90.6px; animation-delay:0.57s">
+          <circle class="wave" r="3.63" fill="hsl(241, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-5.32s" />
+        </g>
+      </g>
+      <g transform="translate(624.6, 227.4)">
+        <g class="intro" style="--dx:-131px; --dy:-90.6px; animation-delay:0.58s">
+          <circle class="wave" r="3.63" fill="hsl(244, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-5.46s" />
+        </g>
+      </g>
+      <g transform="translate(663.3, 227.4)">
+        <g class="intro" style="--dx:-160px; --dy:-90.6px; animation-delay:0.6s">
+          <circle class="wave" r="3.63" fill="hsl(247, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-5.6s" />
+        </g>
+      </g>
+      <g transform="translate(702.1, 227.4)">
+        <g class="intro" style="--dx:-189.1px; --dy:-90.6px; animation-delay:0.62s">
+          <circle class="wave" r="3.63" fill="hsl(250, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-5.74s" />
+        </g>
+      </g>
+      <g transform="translate(740.9, 227.4)">
+        <g class="intro" style="--dx:-218.2px; --dy:-90.6px; animation-delay:0.64s">
+          <circle class="wave" r="3.63" fill="hsl(253, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-5.88s" />
+        </g>
+      </g>
+      <g transform="translate(779.7, 227.4)">
+        <g class="intro" style="--dx:-247.3px; --dy:-90.6px; animation-delay:0.67s">
+          <circle class="wave" r="3.63" fill="hsl(256, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-6.02s" />
+        </g>
+      </g>
+      <g transform="translate(818.5, 227.4)">
+        <g class="intro" style="--dx:-276.4px; --dy:-90.6px; animation-delay:0.69s">
+          <circle class="wave" r="3.63" fill="hsl(258, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-6.16s" />
+        </g>
+      </g>
+      <g transform="translate(857.3, 227.4)">
+        <g class="intro" style="--dx:-305.5px; --dy:-90.6px; animation-delay:0.72s">
+          <circle class="wave" r="3.63" fill="hsl(261, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-6.3s" />
+        </g>
+      </g>
+      <g transform="translate(896.1, 227.4)">
+        <g class="intro" style="--dx:-334.6px; --dy:-90.6px; animation-delay:0.75s">
+          <circle class="wave" r="3.63" fill="hsl(264, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-6.44s" />
+        </g>
+      </g>
+      <g transform="translate(934.9, 227.4)">
+        <g class="intro" style="--dx:-363.7px; --dy:-90.6px; animation-delay:0.78s">
+          <circle class="wave" r="3.63" fill="hsl(267, 95%, 72%)"
+            style="--amp-neg:-19.8px; --amp-pos:19.8px; --op-min:0.42; --op-max:0.84; animation-delay:-6.58s" />
+        </g>
+      </g>
+  </g>
+</svg>
